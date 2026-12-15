@@ -1,0 +1,186 @@
+{
+  "version": 3,
+  "global": {
+    "transition": "fade",
+    "transition_duration": 0.8
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "transition": "none",
+      "animations": [
+        {
+          "target": "S01_TITLE",
+          "effect": "fade",
+          "trigger": "on_click",
+          "duration": 0.9,
+          "delay": 0
+        },
+        {
+          "target": "S01_SUB",
+          "effect": "fade",
+          "trigger": "after_previous",
+          "duration": 0.7,
+          "delay": 0.1
+        },
+        {
+          "target": "S01_STATS",
+          "effect": "fade",
+          "trigger": "after_previous",
+          "duration": 0.7,
+          "delay": 0.1
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "transition": {
+        "effect": "morph",
+        "duration": 1.2
+      },
+      "animations": [
+        {
+          "target": "S02_HEADLINE",
+          "effect": "fade",
+          "trigger": "on_click",
+          "duration": 0.7,
+          "delay": 0
+        },
+        {
+          "target": "S02_BODY",
+          "effect": "fade",
+          "trigger": "after_previous",
+          "duration": 0.6,
+          "delay": 0.1
+        },
+        {
+          "target": "S02_FACETS",
+          "effect": "fade",
+          "trigger": "after_previous",
+          "duration": 0.7,
+          "delay": 0.1
+        },
+        {
+          "target": "S02_SMALLIMG",
+          "effect": "fade",
+          "trigger": "after_previous",
+          "duration": 0.6,
+          "delay": 0.1
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "transition": "fade",
+      "animations": [
+        {
+          "target": "S03_HEADLINE",
+          "effect": "fade",
+          "trigger": "on_click",
+          "duration": 0.7,
+          "delay": 0
+        },
+        {
+          "target": "S03_BODY",
+          "effect": "fade",
+          "trigger": "after_previous",
+          "duration": 0.6,
+          "delay": 0.1
+        },
+        {
+          "target": "S03_PHOTO",
+          "effect": "fade",
+          "trigger": "after_previous",
+          "duration": 0.7,
+          "delay": 0.1
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "transition": {
+        "effect": "morph",
+        "duration": 1.2
+      },
+      "animations": [
+        {
+          "target": "S04_HEADLINE",
+          "effect": "fade",
+          "trigger": "on_click",
+          "duration": 0.7,
+          "delay": 0
+        },
+        {
+          "target": "S04_BODY",
+          "effect": "fade",
+          "trigger": "after_previous",
+          "duration": 0.6,
+          "delay": 0.1
+        },
+        {
+          "target": "S04_BADGES",
+          "effect": "fade",
+          "trigger": "after_previous",
+          "duration": 0.6,
+          "delay": 0.1
+        },
+        {
+          "target": "S04_SIGNAL",
+          "effect": "motion_path",
+          "trigger": "on_click",
+          "duration": 2.8,
+          "delay": 0,
+          "path": {
+            "type": "custom",
+            "path_string": "M 0,0 C 0.0706,0 0.1106,0.1367 0.1481,0.1367 C 0.2106,0.1367 0.2700,0.0500 0.2700,-0.1000 C 0.2700,0.1600 0.2700,0.4267 0.1481,0.4267"
+          }
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "transition": "fade",
+      "animations": [
+        {
+          "target": "S05_HEADLINE",
+          "effect": "fade",
+          "trigger": "on_click",
+          "duration": 0.7,
+          "delay": 0
+        },
+        {
+          "target": "S05_APPS",
+          "effect": "fade",
+          "trigger": "after_previous",
+          "duration": 0.8,
+          "delay": 0.1
+        },
+        {
+          "target": "S05_CAREERS",
+          "effect": "fade",
+          "trigger": "after_previous",
+          "duration": 0.7,
+          "delay": 0.1
+        },
+        {
+          "target": "S05_CTA",
+          "effect": "fade",
+          "trigger": "after_previous",
+          "duration": 0.7,
+          "delay": 0.1
+        },
+        {
+          "target": "S05_SIGNAL",
+          "effect": "motion_path",
+          "trigger": "on_click",
+          "duration": 1.8,
+          "delay": 0,
+          "path": {
+            "type": "custom",
+            "path_string": "M 0,0 L 0.5385,0"
+          }
+        }
+      ]
+    }
+  ]
+}

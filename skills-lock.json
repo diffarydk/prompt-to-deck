@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "presentation-design": {
+      "source": "blisse-code/presentation-design-skill",
+      "sourceType": "github",
+      "skillPath": "skill/SKILL.md",
+      "computedHash": "d217ed373b3fbb30b8634e86d9dad6f7a4401644b4727d3f1ab897fd72a8297c"
+    }
+  }
+}
